@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<style>
+    body {
+        background-color: #ed58f0 !important;
+    }
+</style>
+<h1>Welcome!</h1>
+<div style="padding: 20px;">
+    <ul>
+        {% for data in features %}
+        <li>{{ data }}</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}
